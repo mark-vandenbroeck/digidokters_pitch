@@ -43,6 +43,15 @@ section.s{padding:4rem 0}section.s+section.s{border-top:1px solid var(--line)}
 .band{background:var(--deep);color:#e8f1ef;padding:3.5rem 0}.band h2{color:#fff}.band p{color:#a9c3c5}
 .band .btn.ghost{color:#e8f1ef!important;border-color:#3b5b5d}.band .btn.ghost:hover{background:#12373b}
 .band .btn{color:#062a27!important;background:var(--sun);border-color:var(--sun)}.band .btn:hover{background:#ffcd5c;border-color:#ffcd5c}
+.demohead{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;margin-bottom:1.8rem}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.rc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:1.2rem;padding:1.6rem;display:flex;flex-direction:column}
+.rch{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between}.rch h3{color:#fff;margin:0;font-size:1.4rem}
+.pill{background:rgba(63,130,230,.22);border:1px solid rgba(110,160,240,.5);color:#a9c8ff;border-radius:999px;padding:.25rem .85rem;font-size:.9rem;white-space:nowrap}
+.rc>p{flex:1;margin:.9rem 0 1.3rem;line-height:1.7}
+.cred{background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.1);border-radius:.9rem;padding:1rem 1.2rem;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem}
+.cred div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .8rem;padding:.3rem 0}.cred span{color:#8aa4a7}.cred code{color:#fff;background:none;padding:0;overflow-wrap:anywhere}
+.warn{margin-top:1.6rem;border-left:4px solid var(--sun);background:rgba(242,182,50,.1);border-radius:.4rem;padding:1rem 1.2rem}.warn strong{color:var(--sun)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);color:var(--ink)}
 th,td{text-align:left;padding:.7rem 1rem;border-bottom:1px solid var(--line)}th{font-family:var(--display)}tr:last-child td{border:0}
 code{background:var(--paper);padding:.1rem .4rem;border-radius:.3rem}
