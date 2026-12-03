@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digidokters – registratie en planning voor digitale hulp</title><meta name="description" content="Gratis webapp om bezoekers, activiteiten en vrijwilligers van je Digidokters-punt te beheren.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Digidokters</a>
+<nav aria-label="Hoofdmenu"><a href="index.html#functies">Functies</a><a class="btn" href="index.html#demo">Probeer de demo</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div>
+<h1>Digitale hulp organiseren zonder papierwerk.</h1>
+<p class="lead">Een gratis webapp voor organisaties met een Digidokters-punt: bezoekers registreren, activiteiten plannen, vrijwilligers opvolgen en inzicht krijgen in wat mensen echt vragen.</p>
+<div class="actions"><a class="btn" href="#demo">Probeer de demo</a><a class="btn ghost" href="#functies">Bekijk de functies</a></div></div>
+<div class="mock" aria-label="Voorbeeld van het registratieformulier"><div class="ctx" aria-hidden="true"><span>Zaterdag</span><span>Digidokter: Jan</span><span>Locatie: Bibliotheek</span></div>
+<b>Hulpvraag</b><div class="field" aria-live="polite"><span id="vt" class="muted">Tik een onderwerp aan…</span></div>
+<div class="chips" role="group" aria-label="Snelle onderwerpen"><button class="chip" aria-pressed="false">itsme</button><button class="chip" aria-pressed="false">WhatsApp</button><button class="chip" aria-pressed="false">E-mail</button><button class="chip" aria-pressed="false">Smartschool</button><button class="chip" aria-pressed="false">Wifi/Router</button></div>
+<div class="res">Na het opslaan wordt de vraag automatisch ingedeeld, met een zekerheidsscore en motivering.</div></div></div></section>
+<section class="facts"><div class="wrap"><div><strong>Alle platformen</strong><span>Windows, Mac, Linux, tablet en smartphone</span></div><div><strong>Volledig gratis</strong><span>Geen licenties of abonnementen</span></div><div><strong>Gebouwd voor inloopmomenten</strong><span>Touchscreen-vriendelijke registratie</span></div><div><strong>Meteen statistieken</strong><span>Bestaande registraties kunnen waarschijnlijk ingeladen worden</span></div></div></section>
+<section class="s" id="functies"><div class="wrap"><div class="sh"><h2>Alles wat je Digidokters-punt nodig heeft</h2><p>Kies een onderdeel voor meer uitleg.</p></div><div class="grid"><a class="card" href="registratie.html"><h3>Registratie van bezoekers</h3><p>Snel en eenvoudig registreren, ook op een druk inloopmoment.</p><em>Lees meer</em></a><a class="card" href="agenda.html"><h3>Agenda en planning</h3><p>Eenmalige en terugkerende activiteiten, met optionele inschrijvingen.</p><em>Lees meer</em></a><a class="card" href="statistieken.html"><h3>Statistieken en dashboard</h3><p>Vier dashboards over bezoekers, vrijwilligers, vragen en deelnemers.</p><em>Lees meer</em></a><a class="card" href="documentbeheer.html"><h3>Documentbeheer</h3><p>Documenten van je organisatie op één plaats.</p><em>Lees meer</em></a><a class="card" href="evaluatieformulieren.html"><h3>Evaluatieformulieren</h3><p>Laat deelnemers activiteiten evalueren.</p><em>Lees meer</em></a><a class="card" href="stamgegevens.html"><h3>Stamgegevens</h3><p>Beheer zelf de lijsten die de app gebruikt.</p><em>Lees meer</em></a><a class="card" href="feedback.html"><h3>Feedback en meedenken</h3><p>Gebruikers denken mee over de app.</p><em>Lees meer</em></a><a class="card" href="groepen.html"><h3>Groepen en autorisatiebeheer</h3><p>Bepaal wie wat mag zien en doen.</p><em>Lees meer</em></a><a class="card" href="communicatie.html"><h3>Interne communicatie</h3><p>Houd je vrijwilligers op de hoogte.</p><em>Lees meer</em></a></div></div></section>
+<section class="band" id="demo"><div class="wrap two"><div><h2>Zelf proberen?</h2><p style="margin-top:.8rem">De demo bevat fictieve gegevens. De data kunnen op elk moment gereset worden.</p></div>
+<div><p><a class="btn" href="https://digidokters.onrender.com" target="_blank" rel="noopener">Open de demo</a></p>
+<div class="scroll"><table><thead><tr><th>Rol</th><th>Gebruikersnaam</th><th>Wachtwoord</th></tr></thead><tbody><tr><td>Lezer</td><td><code>lezer@example.com</code></td><td><code>digidokters</code></td></tr><tr><td>Medewerker</td><td><code>medewerker@example.com</code></td><td><code>digidokters</code></td></tr><tr><td>Beheerder</td><td><code>beheerder@example.com</code></td><td><code>digidokters</code></td></tr></tbody></table></div></div></div></section></main>
+<footer><div class="wrap"><p style="margin:0">Interesse of vragen? <a href="mailto:mark.vandenbroeck@gmail.com">mark.vandenbroeck@gmail.com</a></p></div></footer>
+<script>
+var c=document.querySelectorAll('.chip'),o=document.getElementById('vt');
+c.forEach(function(b){b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')=='true'?'false':'true');
+var on=[].filter.call(c,function(x){return x.getAttribute('aria-pressed')=='true'}).map(function(x){return x.textContent});
+o.textContent=on.length?on.join(', '):'Tik een onderwerp aan…';o.className=on.length?'':'muted'}});
+</script></body></html>
